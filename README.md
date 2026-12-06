@@ -13,23 +13,29 @@
 
 <img src="assets/h-about.svg" width="100%" alt="About" />
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, stack and current projects" />
-
 </div>
 
-```ts
-const raj = {
-  role         : "Full Stack Developer",
-  location     : "Goa → Pune, India 🇮🇳",
-  education    : "MCA @ MIT-WPU",
-  focus        : ["Web Apps", "Real-time Systems", "AI Integrations", "Mobile"],
-  currentlyOn  : ["Soul-Sync (collab)", "money-machine", "Anime Tracker"],
-  alsoDo       : ["UI/UX in Figma", "Algorithmic trading", "Content creation"],
-  funFact      : "I think in components and dream in async/await",
-  philosophy   : "Ship it. Break it. Fix it. Ship it better.",
-  available    : true,   // open to full-time roles & interesting projects
-};
-```
+<table>
+<tr>
+<td width="55%" valign="top" align="left">
+
+Full stack developer building web applications across the front end and back end, with experience integrating AI features.
+
+Final-year MCA student seeking an entry-level full-stack developer role.
+
+</td>
+<td width="45%" valign="top" align="left">
+
+| | |
+|---|---|
+| **Location** | Pune, India |
+| **Education** | MCA (final year) |
+| **Seeking** | Full-stack developer role |
+| **Focus** | Web applications, APIs, AI integration |
+
+</td>
+</tr>
+</table>
 
 <br/>
 
