@@ -4,16 +4,7 @@
 
 <img src="assets/h-about.svg" width="100%" alt="About" /> </div> <table> <tr> <td width="55%" valign="top" align="left">
 
-Full stack developer building web applications across the front end and back end, with experience integrating AI features.
-
-Final-year MCA student seeking an entry-level full-stack developer role.
-
-</td> <td width="45%" valign="top" align="left">
-	
-Location	Pune, India
-Education	MCA (final year)
-Seeking	Full-stack developer role
-Focus	Web applications, APIs, AI integration
+Full stack developer building web applications across the front end and back end
 </td> </tr> </table> <br/> <div align="center"> <img src="assets/h-tech-stack.svg" width="100%" alt="Tech stack" />
 
 Languages<br/> <img src="https://skillicons.dev/icons?i=js&theme=dark" width="52" height="52" alt="JavaScript" title="JavaScript" />  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="52" height="52" alt="Python" title="Python" />  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="52" height="52" alt="Java" title="Java" />  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="52" height="52" alt="HTML5" title="HTML5" />  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="52" height="52" alt="CSS3" title="CSS3" />
